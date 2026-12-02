@@ -7,6 +7,11 @@ tags:
   - react
 ---
 
+> ⚠️ **2026-12-01：app12 已經係 premiumDiscount（保單優惠計算機）。**
+> fund_canlendar **唔好再上 WordPress `app12`**：uploader 已鎖 `app12 owner = premiumDiscount`，
+> 由呢個 repo 上 app12 會回 **HTTP 409 `aim_bundle_owner_mismatch`**。
+> 如需重新上線，先同用戶確認新 appN，並帶 `X-AIM-App-Owner: fund_canlendar`。
+
 # Vite + React + Caddy
 
 This is a [Vite + React](https://vitejs.dev/guide/#trying-vite-online) starter that uses [Caddy](https://caddyserver.com/).
